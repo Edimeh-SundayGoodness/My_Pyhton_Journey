@@ -34,7 +34,7 @@ Here are the projects I've completed so far:
 | 4. | Even and Odd Checker | Checks whether a number is even or odd. | Completed |
 | 5. | Multiplication Table Generator | Generates multiplication tables for a given number | Completed |
 | 6. | Number Guessing Game | A game where users guess a randomly generated number. | Completed|
-| 7. | Rock Paper Scissors | A simple game against the computer | In Progress|
+| 7. | Rock Paper Scissors | A simple game against the computer | Completed |
 
 ## **📚 Concepts Covered So Far**
 

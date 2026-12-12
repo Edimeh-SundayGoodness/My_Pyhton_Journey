@@ -93,6 +93,7 @@ I will not relly say I faced any difficult challenge, the only thing I would say
 * Number Checker (To check for an even or odd)
 * Multiplication Table
 * Number Guessing game
+* Rock, Paper, Scissors game
 
 #### What I learned:
 
