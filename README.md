@@ -35,6 +35,7 @@ Here are the projects I've completed so far:
 | 5. | Multiplication Table Generator | Generates multiplication tables for a given number | Completed |
 | 6. | Number Guessing Game | A game where users guess a randomly generated number. | Completed|
 | 7. | Rock Paper Scissors | A simple game against the computer | Completed |
+| 8. | Student GPA Calculator | A simple calculator that calculates the GPA os students | Completed |
 
 ## **📚 Concepts Covered So Far**
 
