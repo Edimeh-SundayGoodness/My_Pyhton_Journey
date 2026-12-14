@@ -36,6 +36,7 @@ Here are the projects I've completed so far:
 | 6. | Number Guessing Game | A game where users guess a randomly generated number. | Completed|
 | 7. | Rock Paper Scissors | A simple game against the computer | Completed |
 | 8. | Student GPA Calculator | A simple calculator that calculates the GPA os students | Completed |
+| 9. | Password Generator | A simple program that generates a strong password for you depending on the input number | Completed |
 
 ## **📚 Concepts Covered So Far**
 

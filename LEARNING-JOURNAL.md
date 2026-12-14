@@ -124,9 +124,11 @@ I will not relly say I faced any difficult challenge, the only thing I would say
 #### Projects Completed
 
 * Student GPA Calculator
+* Password generator
 
 #### What I learned
 
+From the Student GPA calculator, I learnt how to:
 1. How to use for loops to collect information for multiple courses.
 2. How to use conditional statements (if, elif, and else) to assign grades and grade points based on scores.
 3. How to use accumulator variables to keep track of total weighted points and credit units.
@@ -134,11 +136,29 @@ I will not relly say I faced any difficult challenge, the only thing I would say
 5. How to calculate GPA using the total weighted points and total credit units.
 6. How to validate user input and handle invalid scores.
 
+From the Password generator, I learnt how to:
+1. How to import and use Python's random module.
+2. How to use random.choice() to select random characters.
+3. How to combine strings using the + operator.
+4. How to use lists to store collections of characters.
+5. How to use for loops to generate multiple characters.
+6. How to use an empty string to build a password.
+7. How to control the length of generated output using user input.
+
 #### Challenges I encountered:
 
+From the GPA calculator, the challenges are:
 * Understanding how weighted grade points are calculated.
 * Understanding why the total variables must be initialised before the loop.
 * Understanding why the final GPA calculation must happen outside the loop.
+
+From the password generator, the challenges I encountered are:
+* Understanding how random.choice() selects an item from a list.
+* Understanding the difference between selecting an entire string and selecting individual characters.
+* Combining different strings (letters, numbers, and special characters) into one collection.
+* Understanding how to use an empty string to build the generated password.
+* Understanding why printing inside the loop displayed characters separately instead of producing one complete password.
+* Remembering to include uppercase and lowercase letters in the character collection.
 
 #### Key takeaway:
 
