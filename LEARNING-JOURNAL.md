@@ -164,7 +164,101 @@ From the password generator, the challenges I encountered are:
 
 I learned how to combine loops, conditional statements, variables, and arithmetic operations to build a practical GPA calculator. I also gained a better understanding of how GPA is calculated using course grade points and credit units.
 
+### Day 6 – Python To-Do List Manager
 
+#### 1. Project Overview
+
+Today, I built a command-line To-Do List Manager using Python.
+
+The application allows users to:
+- Create new tasks.
+- View all available tasks.
+- Edit existing tasks.
+- Add tasks to the current task list.
+- Delete tasks.
+- Mark tasks as completed.
+- Exit the application.
+
+I used a list containing dictionaries to store tasks and their completion status.
+
+#### 2. Python Concepts Practised
+
+| Concept | Application |
+|---|---|
+| Variables | Storing user inputs and task information. |
+| Data types | Working with strings, integers, lists, dictionaries and booleans. |
+| Lists | Storing multiple tasks. |
+| Dictionaries | Storing task descriptions and completion statuses. |
+| Nested data structures | Working with dictionaries inside a list. |
+| List methods | Using `append()` and `pop()` to add and remove tasks. |
+| Dictionary operations | Accessing and updating dictionary values. |
+| Conditional statements | Using `if`, `elif` and `else` to control program decisions. |
+| While loops | Keeping the application running until the user exits. |
+| For loops | Iterating through available tasks. |
+| `enumerate()` | Displaying tasks with numbered positions. |
+| Functions | Organising reusable sections of code. |
+| User input | Collecting information from users. |
+| Type conversion | Converting user input using `int()`. |
+| Exception handling | Using `try` and `except ValueError`. |
+| Boolean values | Tracking whether tasks are completed or pending. |
+| F-strings | Formatting task information for display. |
+| Input validation | Preventing invalid task numbers and inputs. |
+
+#### 3. Important Things I Learnt
+
+1. How to store multiple dictionaries inside a list.
+2. How to access dictionary values using their keys.
+3. How to access individual list elements using indexing.
+4. Why Python uses zero-based indexing.
+5. How to add new elements to a list using `.append()`.
+6. How to remove elements by their positions using `.pop()`.
+7. How to modify existing dictionary values.
+8. How to use boolean values to track task completion.
+9. How to validate user input before performing operations.
+10. How to use `continue` and `break` to control loops.
+11. How to handle invalid inputs using exception handling.
+12. How to debug errors and understand Python error messages.
+
+#### 4. Challenges Encountered and Solutions
+
+| Challenges | What I learnt |
+|---|---|
+| Only the last task was being stored. | How to append multiple items correctly to a list. |
+| Encountered a TypeError when combining a list and string. | Understanding data types and compatible operations. |
+| Had difficulty replacing an existing task. | How to access and update list elements using indexes. |
+| Had difficulty accessing individual task descriptions. | How to retrieve specific dictionary values using keys. |
+| Encountered a TypeError involving string indexes. | Understanding the difference between strings and dictionaries. |
+| Encountered a ValueError when removing tasks. | Understanding the difference between `.remove()` and `.pop()`. |
+| Encountered a NameError involving an undefined variable. | Understanding variable scope and execution order. |
+| The program restarted the menu after invalid input. | Understanding loop control and the placement of `continue`. |
+| Encountered a TypeError when accessing a task dictionary. | Understanding how to access nested dictionaries correctly. |
+
+#### 5. Key Takeaways
+
+- I gained a better understanding of lists and dictionaries.
+- I learnt how to combine different data structures to build a functional application.
+- I improved my understanding of loops and conditional statements.
+- I became more comfortable handling user input and validating data.
+- I improved my debugging and problem-solving skills.
+- I learnt how to implement basic CRUD operations (Create, Read, Update and Delete).
+
+#### 6. Areas for Improvement
+
+Although the application works, there are still improvements I can make:
+
+- Implement file handling to save tasks permanently.
+- Ensure tasks remain available after restarting the application.
+- Improve input validation and error handling.
+- Organise the application into more reusable functions.
+- Improve the overall user experience.
+
+#### 7. Personal Reflection
+
+Building this project helped me understand how different Python concepts work together in a practical application.
+
+I encountered several errors during development, particularly when working with nested lists and dictionaries. However, debugging these errors helped me understand my code better.
+
+One of my biggest lessons was learning not just how to write code, but how to understand the logic behind it and identify mistakes independently.
 
 
 
